@@ -1,0 +1,27 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';font-src 'self';img-src 'self' data: blob: https://tiles.maps.eox.at;connect-src 'self' https://api.open-meteo.com https://geocoding-api.open-meteo.com https://nominatim.openstreetmap.org https://s3.amazonaws.com https://tiles.maps.eox.at;manifest-src 'self';base-uri 'none';form-action 'self'"><title>How Should I glide? works, and what it can’t tell you</title><meta name="description" content="How the yes, maybe or no is worked out from five weather forecasts, what it leaves out, and where the data comes from."><link rel="canonical" href="https://shouldiglide.com/about.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Should I glide?"><meta property="og:title" content="How Should I glide? works, and what it can’t tell you"><meta property="og:description" content="How the yes, maybe or no is worked out from five weather forecasts, what it leaves out, and where the data comes from."><meta property="og:url" content="https://shouldiglide.com/about.html"><meta property="og:image" content="https://shouldiglide.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Should I glide? A glider over a round 3D model of the hills around an airfield"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#a9d0ec"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="preload" href="a/geist.7daf6296.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="a/style.0055e355.css"></head><body class="paper"><main class="doc"><p><a href="./">Should I glide?</a></p><h1>About Should I glide?</h1>
+<p class="big">It gives a plain yes, maybe or no on whether a day looks worth the drive to the airfield. It’s a free, unofficial hobby site, not run by or for any club.</p>
+<h2>How it decides</h2>
+<p>It compares five weather services, hour by hour, for the airfield you choose: the UK Met Office, ECMWF, Germany’s ICON, the US GFS and Météo-France. For each one, an hour counts as flyable when:</p>
+<ul><li>it’s dry, with no fog</li><li>gusts are under your limit, which starts at 22 knots and can be changed</li><li>low cloud isn’t covering half the sky below about 1,000 ft</li><li>it’s daylight, and 09:00 or later</li></ul>
+<p>A forecast needs three flyable hours in a row to vote yes. Most of them must agree for the answer to be “Yes”. If they’re split, it says “Maybe”.</p>
+<h2>What it can’t tell you</h2>
+<ul>
+<li><b>Whether the club is open or flying.</b> That depends on instructors, tugs, winches and people. Check with them.</li>
+<li><b>Whether the ground is usable.</b> A dry day after a wet week can still mean a waterlogged field.</li>
+<li><b>Whether you’re within limits.</b> Crosswind, launch and glider limits are yours and your club’s. Add a runway heading and it will show the crosswind, but it won’t judge it.</li>
+<li><b>Rough air.</b> Rotor, curl-over behind a ridge and wave aren’t worked out.</li>
+<li><b>Airspace.</b> It doesn’t know about controlled airspace, NOTAMs or danger areas.</li>
+<li><b>How good the soaring will be.</b> Orange patches mark slopes facing the wind, and sun strong enough for thermals. They’re estimates, not a soaring forecast.</li>
+</ul>
+<p>Cloud heights are estimated from temperature and dew point, and are above the ground, not sea level. The hills are drawn taller than life, and the picture says by how much. The glider, birds and drifting specks are there for fun.</p>
+<p><b>Use this to plan a trip, never to decide whether to launch.</b> For that, use an aviation forecast and ask the duty instructor.</p>
+<h2>Where the data comes from</h2>
+<ul>
+<li>Forecasts: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0), from the national services above</li>
+<li>Satellite picture: <a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)</li>
+<li>Hills: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>, from <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">national elevation surveys</a></li>
+<li>Gliding sites, place names and map: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. The list isn’t complete, but you can tap anywhere on the map.</li>
+<li>Drawn with <a href="https://threejs.org">three.js</a> (MIT) and set in <a href="https://vercel.com/font">Geist</a> (OFL)</li>
+</ul>
+<h2>Something wrong?</h2>
+<p>If a site is missing or an answer looks daft, <a href="https://github.com/goveaaron/shouldiglide/issues">tell us on GitHub</a>.</p><p class="end"><a href="./">Back to the forecast</a><a href="privacy.html">Privacy</a></p></main></body></html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shouldiglide.com/sitemap.xml
